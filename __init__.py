@@ -1,0 +1,2 @@
+"""Spoon DID CLI package."""
+
