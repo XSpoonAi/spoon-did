@@ -9,9 +9,10 @@ import {SpoonValidationRegistry} from "../src/SpoonValidationRegistry.sol";
 
 contract Deploy is Script {
     function run() external {
-        address deployer = vm.rememberKey(vm.envUint("PRIVATE_KEY"));
+        uint256 privateKey = vm.envUint("PRIVATE_KEY");
+        address deployer = vm.addr(privateKey);
 
-        vm.startBroadcast(deployer);
+        vm.startBroadcast(privateKey);
 
         SpoonIdentityRegistry identity = new SpoonIdentityRegistry(deployer);
         SpoonReputationRegistry reputation = new SpoonReputationRegistry(identity, deployer);
