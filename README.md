@@ -27,9 +27,9 @@ from spoon_ai.identity.storage_client import DIDStorageClient
 
 client = ERC8004Client(
     rpc_url="https://testnet.rpc.banelabs.org",
-    identity_addr="0x25fC6fF0D5d64a8e12b1f37c476A49637035Db46",
-    reputation_addr="0x2f39DB667cc8d7460677E98790b911C3c2FdC323",
-    validation_addr="0x12ce445C862AB2d635cCdD966a41B6128e9278d3",
+    identity_addr="0xaB5623F3DD66f2a52027FA06007C78c7b0E63508",
+    reputation_addr="0x8bb086D12659D6e2c7220b07152255d10b2fB049",
+    validation_addr="0x18A9240c99c7283d9332B738f9C6972b5B59aEc2",
     private_key=os.environ["PRIVATE_KEY"],
 )
 
@@ -69,9 +69,9 @@ print("agent id", agent_id, "tokenURI", card_uri)
 ```bash
 export RPC_URL=https://testnet.rpc.banelabs.org
 export PRIVATE_KEY=0x...   # your EOA
-export IDENTITY_REGISTRY=0x25fC6fF0D5d64a8e12b1f37c476A49637035Db46
-export REPUTATION_REGISTRY=0x2f39DB667cc8d7460677E98790b911C3c2FdC323
-export VALIDATION_REGISTRY=0x12ce445C862AB2d635cCdD966a41B6128e9278d3
+export IDENTITY_REGISTRY=0xaB5623F3DD66f2a52027FA06007C78c7b0E63508
+export REPUTATION_REGISTRY=0x8bb086D12659D6e2c7220b07152255d10b2fB049
+export VALIDATION_REGISTRY=0x18A9240c99c7283d9332B738f9C6972b5B59aEc2
 
 spoon-did give-feedback --agent-id 1 --score 90 --tag helpful --evidence-uri ipfs://...
 ```
